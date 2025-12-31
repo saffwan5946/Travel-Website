@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (max-width:320px) {
+    
+
+    .content h1 {
+        font-size: 1.4rem !important;
+    }
+
+    .content p {
+        font-size: .9rem !important;
+    }
+
+    .text {
+        padding: 3rem 0px !important;
+    }
+
+    .text h1 {
+        font-size: 1.9rem !important;
+    }
+
+    .boxes {
+        align-items: flex-start !important;
+    }
+}
+
+@media (max-width: 976px) {
+    .item ul {
+        display: none;
+    }
+/* 
+    .mobile {
+        display: flex !important;
+    } */
+
+    .mobile:checked {
+        border: 2px solid red;
+    }
+
+    .button button {
+        display: none;
+    }
+
+    /* .boxes {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+    } */
+
+    
+
+}
+
+@media (max-width: 1462px) {
+    .box {
+        width: 31% !important;
+    }
+}
+@media (max-width: 1158px) {
+    .box {
+        width: 45% !important;
+    }
+}
+@media (max-width: 513px) {
+    .box {
+        width: 99% !important;
+    }
+    /* html{
+        font-size: 13px;
+    } */
+    .text h1{
+        font-size: 2.0rem !important;
+    }
+    .text p{
+        font-size: 1.4rem !important;
+    }
+}
+
+
+.mobile {
+    display: none;
+}
+
+nav {
+    background-color: #142820;
+    height: 40px;
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    top: 0px;
+    width: 100vw;
+    color: white;
+}
+
+.logo {
+    padding: 2px 2px;
+    font-size: 23px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nav-items {
+    display: flex;
+}
+
+.nav-items .nav-item  {
+    list-style: none;
+    padding: 8px 20px;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nav-item a {
+    color: white;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+}
+
+.button {
+    padding: 2px 2px;
+}
+
+.button button {
+    border-radius: 17px;
+    padding: 5px 23px;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: beige;
+    color: black;
+    border: none;
+    transition-property: all;
+    transition-duration: 2s;
+}
+
+.button button:hover {
+    background-color: grey;
+}
+
+.bgimg {
+    background-image: url(https://plus.unsplash.com/premium_photo-1710119487743-48959c984d45?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YmFja2dyb3VuZCUyMGltYWdlfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=600);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: brightness(0.4);
+    height: 95vh;
+    position: relative;
+    z-index: -1;
+}
+
+.content {
+    color: rgb(244, 244, 244);
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.content h1 {
+    font-size: 2.5rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.content p {
+    font-size: 1.3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn {
+    margin-top: 0.8rem;
+    background: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 19px;
+    border-radius: 19px;
+    padding: 6px 32px;
+    color: white;
+    border: 3px solid grey;
+    transition: all 1s;
+}
+
+.btn:hover {
+    color: black;
+    background-color: antiquewhite;
+}
+
+.text {
+    padding: 3rem 5rem;
+    max-width: 650px;
+    /* padding-right: 62rem; */
+}
+
+.text h1 {
+    font-size: 2.8rem;
+    margin-bottom: 1.2rem;
+}
+
+.span {
+    color: rgb(149, 185, 97)
+}
+
+.text p {
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+}
+
+.text button {
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    font-size: 17px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 9px 18px;
+}
+
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 1rem 5rem;
+}
+
+.box {
+    border: 2px solid rgb(240, 240, 240);
+    width: 23%;
+    padding-bottom: 4rem;
+}
+
+.cardcontent {
+    display: flex;
+    flex-direction: column;
+    /* 👈 ye line add kar */
+    justify-content: center;
+    /* vertical center */
+    align-items: center;
+    /* horizontal center */
+
+    margin: 50px auto;
+    /* padding-top: 1.5rem;
+    padding-left: 5rem; */
+}
+
+.cardimg {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.fa-star {
+    color: rgb(181, 181, 100);
+}
+
+.fa-regular {
+    color: rgb(181, 181, 100);
+}
+
+
+
+
+footer {
+    margin-top: 9rem;
+    text-align: center;
+    padding: 0.5rem 0;
+    padding-bottom: 2rem;
+}
+
+.fa-facebook-f {
+    color: rgb(82, 82, 157);
+}
+
+.fa-instagram {
+    color: rgb(210, 160, 169);
+}
+
+.fa-linkedin {
+    color: rgb(82, 82, 157);
+}
+
+/* -------------------------------------------------------------------------------------------------------- */
+
+.mobile-nav-items{
+    display: none;
+
+}
+.mobile-nav-items{
+    list-style: none;
+    padding: 0.5rem 3rem;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* border: 2px solid red; */
+    background-color: #142820;
+    position: absolute;
+    top: 2.5rem;
+    right: 0;
+    left: 0;
+    z-index: -1;
+    
+}
+.mobile-nav-item{
+    padding-bottom: 0.6rem;
+}
+.mobile-nav-item a{
+    color: white;
+    text-decoration: none;
+}
+
+.hamburger-icon{
+    display: none;
+}
+.mobile input[type="checkbox"]:checked ~ .mobile-nav-items {
+     display: block;
+}
+.mobile .fa-xmark{
+    display: none;
+}
+
+.mobile input[type="checkbox"]:checked ~ label .fa-xmark {
+     display: block ;
+}
+.mobile input[type="checkbox"]:checked ~ label .fa-bars{
+     display: none;
+}
+
+@media (max-width: 976px) {
+    .mobile{
+        display: flex !important;
+    }
+}
